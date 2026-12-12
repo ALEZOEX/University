@@ -27,7 +27,7 @@
 | 3 | Исследование Python-пакета | [Задание](https://colab.research.google.com/drive/1JCwOUiSJ6EVxo1cKuWF2ZtkHi6mVAyWX?usp=sharing) | [Пакет-калькулятор](https://github.com/ALEZOEX/python_programming) |
 | 4 | Игра «Поле чудес» | [Задание](https://colab.research.google.com/drive/1_A4ht5erOuqIwZNcdiwaMOl-XHvHqcxm?usp=sharing) | [Код игры](https://github.com/ALEZOEX/wheel-of-fortune-game) |
 | 5 | Office Tweaks, часть 1. Консольная утилита | [Задание](https://colab.research.google.com/drive/1_J3w5jYA59aXtACVUo-9Re_bmg1YSgXq?usp=sharing) | [Консольная версия](https://github.com/ALEZOEX/office-tweaks) |
-| 6 | Office Tweaks, часть 2. Графический интерфейс и командная строка | [Задание](https://colab.research.google.com/drive/1ICo4N7OHEZa9Fb2dpCXLGZTQBTcXKNvi?usp=sharing) | — |
+| 6 | Office Tweaks, часть 2. Графический интерфейс и командная строка | [Задание](https://colab.research.google.com/drive/1ICo4N7OHEZa9Fb2dpCXLGZTQBTcXKNvi?usp=sharing) | [Office Tweaks, часть 2](https://github.com/ALEZOEX/office-tweaks-2) (в работе) |
 
 Нумерация соответствует таблице курса. В старых блокнотах обе части Office Tweaks назывались работами №4 и №5. Здесь это №5 и №6.
 
